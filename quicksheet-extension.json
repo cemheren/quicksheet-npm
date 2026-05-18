@@ -1,0 +1,12 @@
+{
+  "name": "npm package info",
+  "description": "Show npm package version, weekly downloads, license, and author info. Supports multi-package comparison.",
+  "version": "1.0.0",
+  "prefix": "npm:",
+  "entry": "dotnet run --project quicksheet-npm.csproj",
+  "params": [
+    { "name": "package", "description": "Package name (e.g. react) or comma-separated list (react,vue,lodash)", "required": true }
+  ],
+  "width": 2,
+  "height": 7
+}
