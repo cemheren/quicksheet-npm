@@ -37,7 +37,7 @@ npm: react,vue,lodash
 ## Install
 
 ```
-ext: github:cemheren/quicksheet-npm
+ext: github:Deskworks/quicksheet-npm
 ```
 
 Requires [QuickSheet](https://github.com/cemheren/QuickSheet) and the [.NET 9 SDK](https://dotnet.microsoft.com/download).
